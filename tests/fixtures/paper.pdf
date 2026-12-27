@@ -1,0 +1,81 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 152 >>
+stream
+BT
+/F1 12 Tf
+72 720 Td
+(Fixture Paper: Distribution Shift) Tj
+0 -16 Td
+(Abstract) Tj
+0 -16 Td
+(We study distribution shift in image classifiers.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 181 >>
+stream
+BT
+/F1 12 Tf
+72 720 Td
+(1 Introduction) Tj
+0 -16 Td
+(Distribution shift is a common problem.) Tj
+0 -16 Td
+(We define distribution shift as a change in the data distribution.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 96 >>
+stream
+BT
+/F1 12 Tf
+72 720 Td
+(2 Experiments) Tj
+0 -16 Td
+(Distribution shift reduces accuracy.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Title (Fixture Paper: Distribution Shift) /Producer (Paper Concept Assistant fixtures) >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000356 00000 n 
+0000000558 00000 n 
+0000000684 00000 n 
+0000000915 00000 n 
+0000001041 00000 n 
+0000001186 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
+startxref
+1296
+%%EOF

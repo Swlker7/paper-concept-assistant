@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Paper concept assistant",
+    "description": "Explain a concept in the context of a paper you provide, with traceable paper evidence and follow-up questions. In a conversation, attach a text-layer PDF or paste paper text, then ask to explain a concept from the paper. Adds the paper_ingest, paper_locate, paper_read, and paper_verify tools plus the paper-concept-explainer skill. V1 stores parsed text locally under the DSH home, sends only bounded excerpts to the model, and supports text-layer PDFs and UTF-8 text without OCR. PDF input requires DSH's bundled Python with pypdf; text input works without it."
+  }
+}

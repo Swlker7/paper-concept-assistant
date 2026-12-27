@@ -1,0 +1,5 @@
+# Paper Concept Assistant — host-only DSH bundle
+- insert:
+    - id: paper-concept-assistant
+      name: '@local/paper-concept-assistant'
+      config: {}

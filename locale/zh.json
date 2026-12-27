@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "论文概念助手",
+    "description": "结合你提供的论文解释学术概念，提供可追溯的原文依据，并支持围绕该概念继续追问。在对话中上传带文本层的 PDF 或粘贴论文文本，然后让助手解释其中的概念。插件提供 paper_ingest、paper_locate、paper_read、paper_verify 四个工具和 paper-concept-explainer 技能。V1 在 DSH 本机目录保存解析文本，只向模型发送有界片段；支持带文本层的 PDF 和 UTF-8 文本，不做 OCR。解析 PDF 需要 DSH 运行时自带的 Python 与 pypdf，纯文本输入不需要。"
+  }
+}
